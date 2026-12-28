@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K17 网页模拟器 · W001</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="page-head">
+  <div class="title-row">
+    <h1>K17 网页模拟器 <span class="ver">W001</span></h1>
+    <p class="sub">7 主题 × FiiO K17 前面板 · 屏幕渲染复刻固件 <b>V265001</b> · 1020×240 逻辑分辨率 · 25 fps</p>
+  </div>
+
+  <div class="ctl-groups">
+    <section class="ctl" id="grp-audio">
+      <h2>音频源</h2>
+      <div class="btns" id="tone-btns">
+        <button data-tone="1k">1 kHz 正弦</button>
+        <button data-tone="100">100 Hz</button>
+        <button data-tone="10k">10 kHz</button>
+        <button data-tone="white">白噪声</button>
+        <button data-tone="pink">粉红噪声</button>
+        <button data-tone="sweep">20Hz→20kHz 扫频</button>
+        <button data-tone="music">合成音乐样段</button>
+        <button data-tone="silence">静音</button>
+        <label class="btn file-btn">导入本地音频<input type="file" id="file-in" accept="audio/*,.dsf,.dff" hidden></label>
+      </div>
+      <div class="src-now" id="src-now">当前：未选择</div>
+    </section>
+
+    <section class="ctl" id="grp-demo">
+      <h2>演示</h2>
+      <div class="btns">
+        <button data-demo="cycle" class="on">(a) 频谱/磁带/黑胶 循环</button>
+        <button data-demo="fireworks">(b) 烟花演出</button>
+        <button data-demo="notify">(c) 通知界面</button>
+      </div>
+      <div class="btns sub" id="cycle-subs">
+        <button data-sub="auto" class="on">自动轮播</button>
+        <button data-sub="spectrum">锁定频谱</button>
+        <button data-sub="tape">锁定磁带</button>
+        <button data-sub="vinyl">锁定黑胶</button>
+      </div>
+    </section>
+
+    <section class="ctl" id="grp-body">
+      <h2>机身颜色</h2>
+      <div class="btns">
+        <button data-body="silver" class="on">银</button>
+        <button data-body="black">黑</button>
+      </div>
+      <h2 class="zoom-h">缩放</h2>
+      <div class="btns">
+        <input type="range" id="zoom" min="55" max="120" value="88" step="1">
+        <span id="zoom-val">88%</span>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="devices" aria-label="7 台 K17 前面板"></main>
+
+<footer class="page-foot">
+  <div>K17 网页模拟器 · <b>W001</b> · 屏幕绘制基于固件 <b>V265001</b>（频谱 / 44.1k 磁带 / DSD 黑胶 / 烟花 / 通知）</div>
+  <div>Primer 示波轨迹：「Primer」— DJ_Level_3 &amp; Marv1994 / BUS ERROR Collective（Revision 2025 · Wild #1，非商业演示，保留署名）</div>
+  <div>FiiO 与 K17 为其所有者商标，本页仅为技术复刻演示，与官方无关联。</div>
+</footer>
+
+<script src="js/primer_data.js"></script>
+<script src="js/wordmasks.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/core.js"></script>
+<script src="js/screens.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
